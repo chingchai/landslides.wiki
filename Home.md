@@ -1,4 +1,4 @@
-# Welcome to the landslides wiki!
+# Welcome to the Nan basin landslide wiki!
 ## Let's track
 ### Week 1: 10/07/2017 - 16/07/2017
 - [X] ปรับปรุง Service ข้อมูลน้ำฝนเนื่องจากมีบางสถานีตรวจวัดไม่มีค่าการตรวจวัด 
