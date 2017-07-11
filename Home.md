@@ -10,7 +10,7 @@
 * [X] วิเคราะห์พื้นที่เสี่ยงดินถล่ม โดยใช้วิธีการแบบจำลองทวิ(Binary model) อ้างอิงแบบจำลองจากงานวิจัยของ([ชฎาและคณะ,2550](http://stdb.most.go.th/research_detail.aspx?ResearchId=77932)).
 * [X] วิเคราะห์ Flow accumulate โดยใช้โมดูล r.watershed (https://grass.osgeo.org/grass72/manuals/r.watershed.html)
 * [X] วิเคราะห์ลักษณะภูมิประเทศ(Landform) โดยใช้โมดูล r.geomorphon (https://grass.osgeo.org/grass72/manuals/addons/r.geomorphon.html)
-* [X] สกัดเอาหมู่บ้านที่ตกอยู่ในพื้ื้นที่ลาดชันเชิงเขา (Slope) โดยใช้วิธีการ ([Link](https://github.com/chingchai/landslides/blob/master/scripts/script.setup.py#L33))
+* [X] สกัดเอาหมู่บ้านที่ตกอยู่ในพื้ื้นที่ลาดชันเชิงเขา (Slope) โดยใช้วิธีการ ([Link](https://github.com/chingchai/landslides/blob/master/scripts/grass_strart.sh#L145))
 * [ ] วิเคราะห์ลุ่มน้ำย่อย (sub-watershed) โดยมีเงื่อนไขว่าลุ่มย่อยน้ำจะต้องอยู่ในลุ่มน้ำสาขาของตนเองและขอบจะต้องไม่เกินลุ่มน้ำสาขา
 * [ ] สร้างระบบหลังบ้าน (Backend) สำหรับการวิเคราะห์ข้อมูลพื้นที่เสี่ยงภัยดินถล่มในลุ่มน้ำน่านในเครื่องแม่ข่าย (Server side)
 * [X] เพิ่ม service ข้อมูลเรดาร์ตรวจอากาศรัศมี 240 กิโลเมตร จ.พิษณุโลก และจ.น่าน แบบอัตโนมัติ เพื่อเป็นข้อมูลประกอบ
